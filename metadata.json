@@ -1,0 +1,6 @@
+{
+  "name": "Top-Down Golf",
+  "description": "俯瞰視点（トップダウン）の2Dゴルフゲーム。ボールを引っ張ってショットし、バンカー、池、ダッシュ板などの障害物を攻略してカップインを目指します。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
